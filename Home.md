@@ -1,6 +1,6 @@
 User Stories:
 
--I want to be able to choose an AI difficulty so that I can play against a tough or easy opponent.(Written byLogan)
+-I want to be able to choose an AI difficulty so that I can play against a tough or easy opponent.(Written by Logan)
 
 -I want the easy AI to fire in a predictable pattern so that I can practice against an easy opponent (Written by Justin) 
 
